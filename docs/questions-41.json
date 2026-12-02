@@ -1968,7 +1968,7 @@
       "difficulty": 3,
       "synopsis": "בעולם חרב ואפור, אב ובנו יוצאים למסע הישרדות אל החוף. הם מתמודדים עם רעב, קור וסכנות מצד בני אדם אחרים, ומנסים לשמור על צלם אנוש ועל הקשר ביניהם.",
       "reason": "זהו רומן אמריקאי שתורגם לעברית. העלילה מתארת מסע בעולם פוסט־אפוקליפטי, ולכן הוא מתאים לקטגוריית פרוזה תרגום.",
-      "coverUrl": "",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/he/9/92/%D7%94%D7%93%D7%A8%D7%9A_%D7%9E%D7%A7%D7%90%D7%A8%D7%AA%D7%99.jpg?utm_source=he.wikipedia.org&utm_campaign=index&utm_content=original",
       "options": [
         "פרוזה תרגום",
         "פנטזיה ומדע בדיוני",
@@ -1985,7 +1985,7 @@
       "difficulty": 3,
       "synopsis": "רודיון רסקולניקוב, סטודנט עני בסנקט פטרבורג, מבצע רצח ומנסה להתמודד עם אשמתו ועם ההשלכות המוסריות והנפשיות של מעשיו. הרומן חוקר את גבולות המוסר, המצפון והצדק.",
       "reason": "זהו אחד הרומנים המרכזיים והמשפיעים בספרות הרוסית והעולמית, ונחשב לקלאסיקה ספרותית.",
-      "coverUrl": "",
+      "coverUrl": "https://images.e-vrit.co.il/cdn-cgi/image/width=576,format=auto,quality=85/Images/Products/YediotMasters/hacheteveonshoyed_master.jpg",
       "options": [
         "קלאסיקות",
         "רוסית",
@@ -2002,7 +2002,7 @@
       "difficulty": 3,
       "synopsis": "הפיזיקאי סטיבן הוקינג מסביר רעיונות מרכזיים בפיזיקה המודרנית ובקוסמולוגיה, ובהם חורים שחורים, ממדים נוספים, זמן ותיאוריות על מבנה היקום. הספר מלווה באיורים המסייעים להמחיש את הרעיונות.",
       "reason": "זהו ספר מדע פופולרי העוסק בפיזיקה, באסטרונומיה ובמבנה היקום, ולכן מתאים לקטגוריית מדע וחינוך.",
-      "coverUrl": "",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTufg1yh7lqR_b60q7a4wqTbcN730vtZVHVfwNaMFRyOF-kZ4XqZwHkD3dU&s=10",
       "options": [
         "מדע וחינוך",
         "פנטזיה ומדע בדיוני",
@@ -2013,19 +2013,19 @@
     },
     {
       "id": 120,
-      "category": "פוליטיקה חברה ומדינה",
-      "book": "איך דמוקרטיות מתות",
-      "author": "סטיבן לויצקי ודניאל זיבלט",
+      "category": "אנגלית כללית",
+      "book": "How Democracies Die",
+      "author": "Steven Levitsky and Daniel Ziblatt",
       "difficulty": 3,
-      "synopsis": "החוקרים סטיבן לויצקי ודניאל זיבלט בוחנים כיצד דמוקרטיות עלולות להישחק מבפנים. הם מתארים כיצד מנהיגים שנבחרו בבחירות יכולים להחליש בהדרגה מוסדות, נורמות דמוקרטיות ואת מנגנוני הפיקוח.",
-      "reason": "זהו ספר עיון העוסק במוסדות שלטון, במשטר דמוקרטי ובתהליכים פוליטיים, ולכן הוא מתאים לקטגוריית פוליטיקה חברה ומדינה.",
-      "coverUrl": "",
+      "synopsis": "Steven Levitsky and Daniel Ziblatt examine how democracies can erode from within. They explain how elected leaders can gradually weaken democratic institutions, political norms, and checks on power.",
+      "reason": "This English-language nonfiction book examines democratic government, political institutions, and the processes that can undermine them. It belongs on the general English shelf.",
+      "coverUrl": "https://cdn.kobo.com/book-images/a31bb537-23e2-4bc6-a976-a612570204a7/1200/1200/False/how-democracies-die.jpg",
       "options": [
+        "אנגלית כללית",
         "פוליטיקה חברה ומדינה",
-        "היסטוריה (כללית)",
-        "הגות ופילוסופיה"
+        "היסטוריה (כללית)"
       ],
-      "hint": "הספר בוחן כיצד משטר דמוקרטי יכול להיחלש גם בלי הפיכה צבאית.",
+      "hint": "The book explores how an elected government can gradually weaken democracy without a military coup.",
       "acceptedCategories": []
     }
   ],
