@@ -2282,6 +2282,91 @@
       ],
       "hint": "A girl named Dorothy travels to a magical land and meets a scarecrow, a tin man, and a lion.",
       "acceptedCategories": []
+    },
+    {
+      "id": 136,
+      "category": "רומן רומנטי",
+      "book": "The Notebook",
+      "author": "Nicholas Sparks",
+      "difficulty": 2,
+      "synopsis": "Noah and Allie fall in love as teenagers, but differences in their backgrounds and the events of war separate them. Years later, their story returns through the memories of an elderly man reading from a notebook.",
+      "reason": "The central plot is a love story and the relationship between two people over many years, so it fits the romantic novel category.",
+      "coverUrl": "",
+      "options": [
+        "רומן רומנטי",
+        "אנגלית רומן",
+        "אנגלית פרוזה"
+      ],
+      "hint": "The main focus is a love story that continues across many years.",
+      "acceptedCategories": []
+    },
+    {
+      "id": 137,
+      "category": "ילדים (מסורת / דת)",
+      "book": "כה עשו חכמינו",
+      "author": "שמואל זנדר",
+      "difficulty": 2,
+      "synopsis": "קובץ סיפורים לילדים המבוססים על אגדות חז״ל ומסורות יהודיות. הסיפורים מציגים דמויות, ערכים ומעשיות מן המקורות בשפה המיועדת לקוראים צעירים.",
+      "reason": "הספר מיועד לילדים ומבוסס על סיפורי חז״ל ומסורת ישראל, ולכן מתאים לקטגוריית ילדים (מסורת / דת).",
+      "coverUrl": "",
+      "options": [
+        "ילדים (מסורת / דת)",
+        "יהדות",
+        "ילדים (ראשית קריאה)"
+      ],
+      "hint": "זהו ספר לילדים שמביא סיפורים מן המסורת היהודית ומדברי חז״ל.",
+      "acceptedCategories": []
+    },
+    {
+      "id": 138,
+      "category": "צבא וביטחון",
+      "book": "שיח לוחמים",
+      "author": "אברהם שפירא (עורך)",
+      "difficulty": 3,
+      "synopsis": "אסופת שיחות ועדויות של חיילים וקיבוצניקים לאחר מלחמת ששת הימים. המשתתפים מתארים את חוויות המלחמה, תחושותיהם, שאלות מוסריות והמפגש עם המציאות שלאחר הקרבות.",
+      "reason": "הספר מתעד את חוויותיהם של לוחמים ואת ההתמודדות המוסרית והחברתית בעקבות מלחמה, ולכן מתאים לקטגוריית צבא וביטחון.",
+      "coverUrl": "",
+      "options": [
+        "צבא וביטחון",
+        "היסטוריה עם ישראל",
+        "פוליטיקה חברה ומדינה"
+      ],
+      "hint": "זהו אוסף שיחות של חיילים אחרי מלחמת ששת הימים.",
+      "acceptedCategories": []
+    },
+    {
+      "id": 139,
+      "category": "יהדות",
+      "book": "ספר האגדה",
+      "author": "חיים נחמן ביאליק ויהושע חנא רבניצקי",
+      "difficulty": 3,
+      "synopsis": "אוסף רחב של אגדות, מדרשים וסיפורים מן הספרות התלמודית והמדרשית. העורכים ליקטו וסידרו את המקורות לפי נושאים, כדי להנגיש את אוצר האגדה העברית לקוראים.",
+      "reason": "הספר מרכז מקורות יסוד מן המסורת היהודית, ובהם אגדות חז״ל ומדרשים, ולכן מתאים לקטגוריית יהדות.",
+      "coverUrl": "",
+      "options": [
+        "יהדות",
+        "ילדים (מסורת / דת)",
+        "היסטוריה עם ישראל"
+      ],
+      "hint": "זהו אוסף של אגדות חז״ל ומדרשים, ולא רומן עלילתי.",
+      "acceptedCategories": []
+    },
+    {
+      "id": 140,
+      "category": "הורות משפחה",
+      "book": "הורים משוחררים, ילדים משוחררים",
+      "author": "אדל פייבר ואיליין מייזליש",
+      "difficulty": 2,
+      "synopsis": "הספר מציע להורים דרכים להקשיב לילדים, להבין את רגשותיהם ולנהל שיחות משפחתיות שמקדמות עצמאות ושיתוף פעולה. הוא כולל דוגמאות ותרגילים להתמודדות עם מצבים יומיומיים בבית.",
+      "reason": "זהו ספר הדרכה להורים העוסק בתקשורת עם ילדים וביחסים בתוך המשפחה, ולכן מתאים לקטגוריית הורות משפחה.",
+      "coverUrl": "",
+      "options": [
+        "הורות משפחה",
+        "עידן חדש / עזרה עצמית",
+        "מדע וחינוך"
+      ],
+      "hint": "הספר פונה להורים ומציע דרכים לשפר את התקשורת עם הילדים.",
+      "acceptedCategories": []
     }
   ],
   "categoriesCount": 41
