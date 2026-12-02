@@ -2197,6 +2197,91 @@
       ],
       "hint": "הספר מציע כלים להבנת טיפוסי התנהגות ולשיפור התקשורת.",
       "acceptedCategories": []
+    },
+    {
+      "id": 131,
+      "category": "רבי מכר",
+      "book": "ולא נותר אף אחד",
+      "author": "אגתה כריסטי",
+      "difficulty": 3,
+      "synopsis": "עשרה אנשים מוזמנים לאי מבודד. בזה אחר זה הם מתים בנסיבות מסתוריות, והנותרים מבינים שהרוצח נמצא ביניהם. כל אחד מסתיר סוד, והחשד עובר מאדם לאדם.",
+      "reason": "הספר נחשב לאחד מרבי־המכר הגדולים והידועים בעולם ונמכר בעשרות מיליוני עותקים. כאן הקטגוריה מתייחסת למדף רבי המכר, ולא לסוגה הספרותית.",
+      "coverUrl": "",
+      "options": [
+        "רבי מכר",
+        "אנגלית מתח",
+        "פרוזה תרגום"
+      ],
+      "hint": "זהו ספר מתח מפורסם שנמכר בעשרות מיליוני עותקים ברחבי העולם.",
+      "acceptedCategories": []
+    },
+    {
+      "id": 132,
+      "category": "פרוזה תרגום",
+      "book": "איש ושמו אובה",
+      "author": "פרדריק בקמן",
+      "difficulty": 2,
+      "synopsis": "אובה הוא אדם נרגן וקפדן שמקפיד על כללים וסדר. כאשר שכנים חדשים עוברים לגור לידו, חיי היומיום שלו משתנים, ובהדרגה מתגלה הצד הרגיש והנדיב שמסתתר מאחורי התנהגותו הקשוחה.",
+      "reason": "הרומן נכתב במקור בשוודית ותורגם לעברית, ולכן הוא שייך לקטגוריית פרוזה תרגום.",
+      "coverUrl": "",
+      "options": [
+        "פרוזה תרגום",
+        "פרוזה מקור",
+        "רומן רומנטי"
+      ],
+      "hint": "הסופר הוא שוודי, והספר הגיע לעברית בתרגום משוודית.",
+      "acceptedCategories": []
+    },
+    {
+      "id": 133,
+      "category": "פנטזיה ומדע בדיוני",
+      "book": "מדריך הטרמפיסט לגלקסיה",
+      "author": "דאגלס אדמס",
+      "difficulty": 2,
+      "synopsis": "ארתור דנט מגלה שכדור הארץ עומד להיהרס כדי לפנות מקום לכביש מהיר גלקטי. חברו פורד פרפקט, שמתברר כחייזר, מציל אותו והשניים יוצאים למסע משעשע ברחבי היקום.",
+      "reason": "הספר משלב מסע בחלל, חייזרים, טכנולוגיה עתידנית והומור מדע בדיוני, ולכן הוא מתאים לקטגוריית פנטזיה ומדע בדיוני.",
+      "coverUrl": "",
+      "options": [
+        "פנטזיה ומדע בדיוני",
+        "פרוזה תרגום",
+        "אנגלית פרוזה"
+      ],
+      "hint": "העלילה מתחילה בהריסת כדור הארץ לטובת כביש מהיר בין־כוכבי.",
+      "acceptedCategories": []
+    },
+    {
+      "id": 134,
+      "category": "אנגלית מתח",
+      "book": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "difficulty": 3,
+      "synopsis": "Sherlock Holmes and Dr. Watson investigate the mysterious death of Sir Charles Baskerville and the legend of a terrifying hound said to haunt his family. The investigation leads them across the lonely moors of Devon.",
+      "reason": "This detective novel was written and first published in English. Its central mystery and investigation make it suitable for the English-language thriller shelf.",
+      "coverUrl": "",
+      "options": [
+        "אנגלית מתח",
+        "אנגלית פרוזה",
+        "אנגלית פנטזיה"
+      ],
+      "hint": "Sherlock Holmes investigates a mysterious death and a frightening family legend.",
+      "acceptedCategories": []
+    },
+    {
+      "id": 135,
+      "category": "אנגלית פנטזיה",
+      "book": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "difficulty": 2,
+      "synopsis": "Dorothy is carried by a cyclone from Kansas to the magical Land of Oz. On her journey to the Emerald City, she meets the Scarecrow, the Tin Woodman, and the Cowardly Lion, each hoping the Wizard can grant a wish.",
+      "reason": "This fantasy novel was originally written in English by L. Frank Baum. It belongs on the English fantasy shelf when using the original-language edition.",
+      "coverUrl": "",
+      "options": [
+        "אנגלית פנטזיה",
+        "אנגלית ילדים",
+        "אנגלית פרוזה"
+      ],
+      "hint": "A girl named Dorothy travels to a magical land and meets a scarecrow, a tin man, and a lion.",
+      "acceptedCategories": []
     }
   ],
   "categoriesCount": 41
