@@ -89,14 +89,7 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 </head>
 <body><main>
 <header><h1>אתגר קטגוריות הספרים</h1><p class="muted">שאלון אינטראקטיבי לתרגול סיווג ספרים · סיפור חוזר</p><p>בחרו רמת קושי, עיינו בכריכת הספר ובפרטיו, וסמנו את הקטגוריה המתאימה ביותר.</p></header>
-<section id="resources" aria-labelledby="resourcesTitle" style="margin:0 0 24px;padding:18px;border:1px solid #dbe5dd;border-radius:14px;background:#f8fbf8">
-<h2 id="resourcesTitle" style="margin-top:0">חומרי עזר לסיווג ספרים</h2>
-<p>מדריך הקטגוריות המעודכן זמין לקריאה ולחיפוש באתר.</p>
-<ul style="padding-right:22px;line-height:2">
-<li><a href="./category-guide.html">פתיחת מדריך הקטגוריות וההסברים</a></li>
-</ul>
-<p class="muted" style="margin-bottom:0">המצגות וקובץ Word המקוריים נמצאים בספריית הקבצים של הפרויקט, אך אינם מאוחסנים באתר כקבצים ציבוריים להורדה.</p>
-</section>
+
 <section id="home"><div class="player-field"><label for="playerName"><b>שם השחקן</b></label><input id="playerName" type="text" maxlength="24" autocomplete="nickname" placeholder="הקלידו את שמכם" value=""></div><label style="display:flex;align-items:center;gap:10px;margin:0 0 20px;padding:13px;border:1px solid #dbe5dd;border-radius:12px;background:#f8fbf8;cursor:pointer"><input id="freeMode" type="checkbox" style="width:20px;height:20px;accent-color:#216b45"><span><b>משחק חופשי ללא ניקוד</b><br><small class="muted">אפשר לשחק, לקבל הסברים ולתרגל בלי לשמור תוצאה ובלי להופיע בלוח הדירוג.</small></span></label><h2>בחירת רמת קושי</h2><div class="levels">
 <div class="level"><b>רמה 1 – קל</b><small>קטגוריות ברורות</small><button type="button" data-action="start-0">התחלת הרמה</button></div>
 <div class="level"><b>רמה 2 – בינוני</b><small>הבחנה בין קטגוריות דומות</small><button type="button" data-action="start-1">התחלת הרמה</button></div>
@@ -106,6 +99,14 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 <div class="book"><div><img id="cover" class="cover" alt="כריכת הספר"><small class="muted">כריכת הספר</small></div><div><div id="book" class="title"></div><div id="author" class="muted"></div><div class="synopsis"><b>תקציר הספר</b><p id="synopsis"></p></div><button id="hintButton" class="hint-button" type="button" data-action="hint">הצג רמז</button><div id="hintBox" class="hint-box hidden" aria-live="polite"><b>רמז</b><p id="hintText"></p></div><p><b>מהי הקטגוריה המתאימה ביותר לספר?</b><br><span id="answerInstruction" class="muted" aria-live="polite"></span></p><div id="answers" class="answers"></div><button id="submitMulti" class="hidden" type="button" data-action="submit-multi" style="margin-top:12px">בדיקת התשובות</button><div id="feedback" class="feedback hidden" aria-live="polite"></div></div></div>
 <div class="actions"><button class="secondary" type="button" data-action="home">בחירת רמה אחרת</button><button id="next" type="button" data-action="next" disabled>לשאלה הבאה</button></div></section>
 <section id="result" class="hidden result"><h2 id="resultTitle">סיימתם את הרמה!</h2><p id="resultPlayer"></p><div id="score" class="score"></div><p id="message"></p><div id="strengths" class="feedback good" style="text-align:right"></div><div id="weaknesses" class="feedback bad" style="text-align:right"></div><div class="actions" style="justify-content:center"><button type="button" data-action="replay">משחק חוזר</button><button class="secondary" type="button" data-action="home">בחירת רמה אחרת</button></div></section>
+<details id="resources" style="margin:28px 0 8px;padding:12px 14px;border-top:1px solid #e2e9e3;color:#68776e;font-size:.92rem">
+<summary style="cursor:pointer;color:#68776e;font-weight:600">חומרי עזר לסיווג ספרים</summary>
+<p>מדריך הקטגוריות המעודכן זמין לקריאה ולחיפוש באתר.</p>
+<ul style="padding-right:22px;line-height:2">
+<li><a href="./category-guide.html">פתיחת מדריך הקטגוריות וההסברים</a></li>
+</ul>
+<p class="muted" style="margin-bottom:0">המצגות וקובץ Word המקוריים נמצאים בספריית הקבצים של הפרויקט, אך אינם מאוחסנים באתר כקבצים ציבוריים להורדה.</p>
+</details>
 <footer>מאגר השאלות מבוסס על טבלת הקטגוריות של סיפור חוזר. תקצירי הספרים נכתבו בקיצור לצורך השאלון.<br><strong>נבנה על ידי גפן רוזנבליט גולני - 2026</strong></footer>
 </main>
 <script>
