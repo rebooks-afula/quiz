@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מדריך הקטגוריות | סיפור חוזר</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:18px;background:#f3f7f3;color:#24352b;font-family:Arial,sans-serif;line-height:1.65}main{max-width:1000px;margin:20px auto;background:#fff;padding:clamp(18px,4vw,34px);border-radius:16px;box-shadow:0 8px 28px #173c2412}h1{color:#216b45;margin-top:0}a{color:#216b45}input{width:100%;padding:13px;border:1px solid #b9cbbd;border-radius:9px;font:inherit;margin:10px 0 18px}table{width:100%;border-collapse:collapse}th,td{text-align:right;padding:11px;border-bottom:1px solid #e2eae3;vertical-align:top}th{background:#edf5ef;color:#245a39}tr:nth-child(even){background:#fafcfa}.muted{color:#68776e;font-size:.92rem}@media(max-width:600px){body{padding:0}main{margin:0;border-radius:0;min-height:100vh;padding:18px 13px}th,td{padding:9px 7px;font-size:.94rem}}
+</style></head>
+<body><main>
+<p><a href="./index.html">← חזרה לשאלון הספרים</a></p>
+<h1>מדריך הקטגוריות של סיפור חוזר</h1>
+<p>הסבר קצר לכל קטגוריה מתוך טבלת הקטגוריות המעודכנת. חפשו שם קטגוריה או מילים מההסבר.</p>
+<input id="search" type="search" placeholder="חיפוש קטגוריה או הסבר…" aria-label="חיפוש קטגוריה או הסבר">
+<table><thead><tr><th>קטגוריה</th><th>איך מזהים?</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="muted">הערה: השאלון שומר את שמות הקטגוריות כפי שהם מופיעים במאגר הספרים הקיים, כדי לא לשבש את הסיווגים שכבר נבדקו.</p>
+</main>
+<script>
+const categories=[
+["פרוזה מקור","עלילה שאינה מתאימה לקטגוריה אחרת, ונכתבה בעברית בידי סופר ישראלי."],
+["פנטזיה ומדע בדיוני","קסם, עולמות דמיוניים או טכנולוגיה שאינה קיימת במציאות."],
+["הגות ופילוסופיה","מחשבות ורעיונות על החיים, האדם והעולם."],
+["תצוגה","ספרים פופולריים במיוחד שהלקוחות אוהבים."],
+["פרוזה תרגום","עלילה שאינה מתאימה לקטגוריה אחרת, ותורגמה משפה זרה."],
+["פנאי ותחביבים / טבע ובעלי חיים","מידע על בעלי חיים, טבע, תחביבים או יצירה."],
+["עידן חדש ופסיכולוגיה","ספרים שעוסקים בהתפתחות אישית, הבנת הנפש ושיפור איכות החיים."],
+["עם עובד","ספרים קטנים בהוצאת עם עובד, מכל מיני קטגוריות."],
+["רוסית","ספרים הכתובים בשפה הרוסית."],
+["טיולים","מדריכים, מסלולים, מפות ומידע על טיולים."],
+["הורות משפחה","מידע ועצות על גידול ילדים וחיי משפחה."],
+["היסטוריה (כללית)","ספרים על העבר, שאינם מתמקדים בהיסטוריה של ישראל."],
+["אנגלית כללי","ספרי עיון הכתובים באנגלית."],
+["מטבח","ספרי מתכונים ובישול."],
+["רבי מכר","ספרים מוכרים ואהובים שנמכרו במספרים גדולים."],
+["רומן רומנטי","סיפור שהמרכז שלו הוא אהבה וקשר זוגי."],
+["אנגלית פרוזה","סיפור עלילתי הכתוב באנגלית."],
+["ילדים (מסורת / דת)","ספרי ילדים באותיות גדולות, העוסקים ביהדות או במסורת."],
+["פוליטיקה חברה ומדינה","ספרים על ממשלה, מדינה, החברה וסוציולוגיה."],
+["רומן ארוטי","סיפור למבוגרים שיש בו תוכן מיני."],
+["אנגלית מתח","ספרי מתח הכתובים באנגלית."],
+["ילדים (ראשית קריאה)","ספרים לילדים בתחילת הקריאה, בדרך כלל מנוקדים ועם הרבה ציורים."],
+["היסטוריה עם ישראל","ספרים על העבר של עם ישראל וארץ ישראל."],
+["רומן היסטורי","סיפור עלילתי או סיפור אהבה המתרחש בתקופה היסטורית."],
+["אנגלית רומן","סיפור אהבה הכתוב באנגלית."],
+["ילדים גדולים (מנוקד)","ספרים לילדים בוגרים יותר, בכתב גדול ובניקוד."],
+["ילדים (דפים קשיחים)","ספרים לתינוקות עם דפי קרטון קשיחים."],
+["יהדות","ספרים העוסקים בדת היהודית, במנהגים ובמסורת."],
+["אנגלית פנטזיה","פנטזיה או מדע בדיוני הכתובים באנגלית."],
+["ילדים ספרים גדולים","ספרי ילדים בפורמט גדול."],
+["נוער","סיפורים המיועדים לבני נוער, בדרך כלל בשפה נגישה."],
+["צבא וביטחון","ספרים על צה״ל, צבא, ביטחון ומלחמות."],
+["ביוגרפיה","סיפור חייו של אדם אמיתי."],
+["כלכלה ומנהל עסקים","ספרים על כסף, כלכלה, ניהול ועסקים."],
+["קלאסיקות","יצירות ספרות חשובות ומוכרות שנחשבות לספרי מופת."],
+["שואה","ספרי עיון, מחקר ועדויות העוסקים בשואה."],
+["מדע וחינוך","ספרי לימוד ומידע בתחומי המדע והחינוך."],
+["שירה","ספרי שירים; השירים מופיעים לרוב בשורות קצרות."],
+["אמנות","ספרים על אמנות, ציורים ותמונות."],
+["פרוזה (כללית)","ספרות עלילתית בכריכה קשיחה, גם מקור וגם תרגום."],
+["בריאות ורפואה","ספרים על גוף האדם, בריאות, מחלות ורפואה."]
+];
+const rows=document.getElementById('rows'),search=document.getElementById('search');
+function render(){const term=search.value.trim().toLocaleLowerCase();rows.textContent='';categories.filter(([name,desc])=>(name+' '+desc).toLocaleLowerCase().includes(term)).forEach(([name,desc])=>{const tr=document.createElement('tr'),a=document.createElement('td'),b=document.createElement('td');a.textContent=name;b.textContent=desc;tr.append(a,b);rows.append(tr)});if(!rows.children.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=2;td.textContent='לא נמצאו תוצאות';tr.append(td);rows.append(tr)}}
+search.addEventListener('input',render);render();
+</script></body></html>
